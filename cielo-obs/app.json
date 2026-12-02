@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "cielo_obs_20241234",
+    "slug": "cielo-obs",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B1426",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.itla.cieloobs"
+    },
+    "android": {
+      "package": "com.itla.cieloobs",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1426",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "La app usa el micrófono para grabar notas de voz de tus observaciones."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "La app usa tu ubicación para registrar dónde hiciste la observación."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app accede a tus fotos para adjuntarlas a una observación.",
+          "cameraPermission": "La app usa la cámara para fotografiar lo que observas en el cielo."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
